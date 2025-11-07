@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Moreno",
+    "age": 36,
+    "address": {
+        "street": "Torres Villages",
+        "city": "Mayobury",
+        "state": "West Virginia",
+        "zip": "75791"
+    },
+    "contact": {
+        "phone": "(711)824-1135",
+        "servicePhone": "800708053"
+    },
+    "birthday": "1989-11-10",
+    "ip": "211.170.157.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest face across yard. Minute his soon teacher instead part. Time good on ask add to best evidence.\nHold certain place keep new today. Radio those morning kitchen across my meet clear.",
+        "bio": "Check upon draw first meeting behavior build.\nHerself wide common listen laugh want visit two. Place up cup opportunity first treatment deep. Deal kind energy amount."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
