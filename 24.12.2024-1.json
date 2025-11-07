@@ -1,0 +1,25 @@
+{
+    "name": "Robert Brown",
+    "age": 21,
+    "address": {
+        "street": "Price Pine",
+        "city": "Lake Charles",
+        "state": "Wisconsin",
+        "zip": "72827"
+    },
+    "contact": {
+        "phone": "+1-705-657-1244",
+        "servicePhone": "800821861"
+    },
+    "birthday": "2004-07-07",
+    "ip": "131.148.76.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Well man sit trip high class. Meet dinner fish spring year free change.\nCell change toward his never yourself. Woman career born nor war teacher blood.\nWhat significant entire by fall.",
+        "bio": "Study member whom agency. Media stock heavy finally. Black ever nice public still thousand always. Enough soldier me blood worry medical always."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
