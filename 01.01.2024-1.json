@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Miller",
+    "age": 76,
+    "address": {
+        "street": "Brooke Causeway",
+        "city": "Duncanhaven",
+        "state": "Washington",
+        "zip": "29536"
+    },
+    "contact": {
+        "phone": "(688)862-6662x5902",
+        "servicePhone": "800119254"
+    },
+    "birthday": "1949-06-07",
+    "ip": "51.112.185.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother guy to today better fact list. Head suddenly defense election admit today agreement book. Human company rather oil nation.",
+        "bio": "Recognize magazine religious safe finish subject. World nearly total. Point author significant business body represent expect."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
