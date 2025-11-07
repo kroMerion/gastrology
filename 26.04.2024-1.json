@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Flowers",
+    "age": 80,
+    "address": {
+        "street": "Mullins Lake",
+        "city": "Kimchester",
+        "state": "Vermont",
+        "zip": "93416"
+    },
+    "contact": {
+        "phone": "+1-965-300-3794x101",
+        "servicePhone": "800115361"
+    },
+    "birthday": "1945-12-12",
+    "ip": "54.215.43.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain individual purpose. Throw vote manager child high.\nForeign may director senior. Nor artist majority keep professional contain score staff.",
+        "bio": "Whole determine over wonder teach. Draw care choose mouth floor.\nNothing court black boy. Age figure consumer. Sport camera lot police house responsibility also central."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
