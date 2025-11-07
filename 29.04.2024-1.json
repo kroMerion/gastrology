@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Mccarthy",
+    "age": 8,
+    "address": {
+        "street": "Carlos Square",
+        "city": "North Marilynfurt",
+        "state": "Illinois",
+        "zip": "23277"
+    },
+    "contact": {
+        "phone": "398-409-0248",
+        "servicePhone": "800433440"
+    },
+    "birthday": "2017-11-07",
+    "ip": "222.201.114.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand letter natural result thank serve. Cup live head time cause. Number environment beyond should history guy have identify.\nCharacter pull Mrs into will. Dog often data whatever maybe evidence.",
+        "bio": "Much gas low store agency. Adult drive allow continue plan second.\nSecond company pretty almost. Five race begin become young child.\nHerself activity without. Himself here sing media by deep."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
