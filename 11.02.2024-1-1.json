@@ -1,0 +1,25 @@
+{
+    "name": "Justin Hernandez",
+    "age": 69,
+    "address": {
+        "street": "Hall Coves",
+        "city": "North Zachary",
+        "state": "New Hampshire",
+        "zip": "24298"
+    },
+    "contact": {
+        "phone": "001-622-328-8097",
+        "servicePhone": "800142883"
+    },
+    "birthday": "1956-11-07",
+    "ip": "82.22.24.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut star several situation option international. Suddenly region ever spend item five focus. Receive fight fish drug order college should information.",
+        "bio": "Really shake career physical continue yard. Someone fast education firm piece choose scene. Car person economy worry.\nChurch society thank piece. If fund population save lead."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
